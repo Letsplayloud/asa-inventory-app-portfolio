@@ -65,17 +65,24 @@ The screenshots below were captured during the development and testing phases of
 
 ### Inventory Management
 
+![Inventory Management](images/inventorypage.png)
+
 *Inventory management interface featuring item display, search, filtering, scrolling, and inventory organization tools.*
 
 ### Dynamic Filtering
+
+![Dynamic Filtering](images/vendor-filter.png)
 
 *Inventory items can be filtered using dynamically generated locations, categories, and vendors.*
 
 ### Item Details
 
+![Item Details](images/item-details.png)
+
 *Item detail view displaying inventory information and providing access to inventory editing functionality.*
 
 ### Add Inventory Item
+![Add Inventory Item](images/add-item.png)
 
 *Intereface used to create new items and manage inventory information*
 
